@@ -142,3 +142,36 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants-section {
+  margin-top: 12px;
+}
+
+.participants-header {
+  margin-bottom: 8px;
+  color: #0b3d91;
+  font-weight: 600;
+}
+
+.participants-list {
+  list-style: disc;
+  margin: 0;
+  padding-left: 20px;
+  display: block;
+}
+
+.participants-list li {
+  margin-bottom: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background-color: #f0f7ff;
+  border: 1px solid #d6eaf8;
+  color: #0b3d91;
+  display: inline-block;
+}
+
+.no-participants {
+  color: #6c757d;
+  font-style: italic;
+  margin-top: 6px;
+}
