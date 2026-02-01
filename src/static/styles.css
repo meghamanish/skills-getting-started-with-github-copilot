@@ -154,9 +154,9 @@ footer {
 }
 
 .participants-list {
-  list-style: disc;
+  list-style: none; /* hide bullets */
   margin: 0;
-  padding-left: 20px;
+  padding-left: 0;
   display: block;
 }
 
@@ -167,9 +167,25 @@ footer {
   background-color: #f0f7ff;
   border: 1px solid #d6eaf8;
   color: #0b3d91;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
+.participant-remove {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.participant-remove:hover {
+  background-color: rgba(198, 40, 40, 0.08);
+}
 .no-participants {
   color: #6c757d;
   font-style: italic;
